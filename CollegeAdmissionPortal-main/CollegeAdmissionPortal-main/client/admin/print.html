@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Admission Application</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+rel="stylesheet">
+
+<link rel="stylesheet"
+href="../css/print.css">
+
+</head>
+
+<body>
+
+<div class="a4">
+
+<!-- ================= HEADER ================= -->
+
+<table class="header-table">
+
+<tr>
+
+<td class="logo-cell">
+
+<img
+src="../assets/logo/logo.png"
+class="college-logo">
+
+</td>
+
+<td class="college-cell">
+
+<h1>
+
+St. JOHNS COLLEGE OF
+
+ENGINEERING & TECHNOLOGY
+
+</h1>
+
+<h3>
+
+(AUTONOMOUS)
+
+</h3>
+
+<p>
+
+Yerrakota,
+
+Yemmiganur,
+
+Kurnool District,
+
+Andhra Pradesh - 518360
+
+</p>
+
+<div class="title-box">
+
+ADMISSION APPLICATION FORM
+
+</div>
+
+</td>
+
+<td class="photo-cell">
+
+<img
+
+id="studentPhoto"
+
+class="student-photo">
+
+</td>
+
+</tr>
+
+</table>
+
+<!-- ================= APPLICATION ================= -->
+
+<table class="info-table">
+
+<tr>
+
+<th>
+
+Application No.
+
+</th>
+
+<th>
+
+Admission Type
+
+</th>
+
+<th>
+
+Branch
+
+</th>
+
+</tr>
+
+<tr>
+
+<td id="application_no"></td>
+
+<td id="admission_type"></td>
+
+<td id="branch"></td>
+
+</tr>
+
+</table>
+
+<!-- ================= PERSONAL ================= -->
+
+<div class="section">
+
+1. PERSONAL DETAILS
+
+</div>
+
+<table class="details-table">
+
+<tr>
+
+<th>
+
+Student Name
+
+</th>
+
+<td id="student_name"></td>
+
+<th>
+
+Gender
+
+</th>
+
+<td id="gender"></td>
+
+</tr>
+
+<tr>
+
+<th>
+
+Father Name
+
+</th>
+
+<td id="father_name"></td>
+
+<th>
+
+Mother Name
+
+</th>
+
+<td id="mother_name"></td>
+
+</tr>
+
+<tr>
+
+<th>
+
+Date of Birth
+
+</th>
+
+<td id="dob"></td>
+
+<th>
+
+Aadhaar Number
+
+</th>
+
+<td id="aadhaar"></td>
+
+</tr>
+
+<tr>
+
+<th>
+
+APAAR ID
+
+</th>
+
+<td id="apaar"></td>
+
+<th>
+
+Blood Group
+
+</th>
+
+<td id="blood_group"></td>
+
+</tr>
+
+<tr>
+
+<th>
+
+Caste
+
+</th>
+
+<td id="caste"></td>
+
+<th>
+
+Sub Caste
+
+</th>
+
+<td id="sub_caste"></td>
+
+</tr>
+
+<tr>
+
+<th>
+
+Mother Tongue
+
+</th>
+
+<td id="mother_tongue"></td>
+
+<th>
+
+Religion
+
+</th>
+
+<td id="religion"></td>
+
+</tr>
+
+</table>
+
+<!-- ================= CONTACT ================= -->
+
+<div class="section">
+
+2. CONTACT DETAILS
+
+</div>
+
+<table class="details-table">
+
+<tr>
+
+<th>
+
+Student Mobile
+
+</th>
+
+<td id="student_mobile"></td>
+
+<th>
+
+Parent Mobile
+
+</th>
+
+<td id="parent_mobile"></td>
+
+</tr>
+
+<tr>
+
+<th>
+
+Email
+
+</th>
+
+<td id="email"></td>
+
+<th>
+
+Parent Email
+
+</th>
+
+<td id="parent_email"></td>
+
+</tr>
+
+<tr>
+
+<th>
+
+Address
+
+</th>
+
+<td colspan="3"
+id="address">
+
+</td>
+
+</tr>
+
+</table>
+<!-- ================= ACADEMIC ================= -->
+
+<div class="section">
+
+3. ACADEMIC DETAILS
+
+</div>
+
+<table class="details-table">
+
+<tr>
+
+<th>Qualification</th>
+
+<td id="qualification"></td>
+
+<th>Board / University</th>
+
+<td id="board"></td>
+
+</tr>
+
+<tr>
+
+<th>College / School</th>
+
+<td id="college_name"></td>
+
+<th>Hall Ticket No.</th>
+
+<td id="hallticket"></td>
+
+</tr>
+
+<tr>
+
+<th>Percentage / CGPA</th>
+
+<td id="percentage"></td>
+
+<th>Year of Passing</th>
+
+<td id="passing_year"></td>
+
+</tr>
+
+<tr>
+
+<th>Entrance Exam</th>
+
+<td id="entrance_exam"></td>
+
+<th>Entrance Hall Ticket No.</th>
+
+<td id="entrance_hall"></td>
+
+</tr>
+
+<tr>
+
+<th>Rank</th>
+
+<td id="rank"></td>
+
+<th>Preferred Branch</th>
+
+<td id="preferred_branch"></td>
+
+</tr>
+
+</table>
+
+
+<!-- ================= PARENT ================= -->
+
+<div class="section">
+
+4. PARENT / GUARDIAN DETAILS
+
+</div>
+
+<table class="details-table">
+
+<tr>
+
+<th>Guardian Name</th>
+
+<td id="guardian_name"></td>
+
+<th>Relationship</th>
+
+<td id="relationship"></td>
+
+</tr>
+
+<tr>
+
+<th>Occupation</th>
+
+<td id="occupation"></td>
+
+<th>Annual Income</th>
+
+<td id="income"></td>
+
+</tr>
+
+<tr>
+
+<th>Office / Home Address</th>
+
+<td colspan="3" id="parent_address"></td>
+
+</tr>
+
+</table>
+
+
+<!-- ================= DECLARATION ================= -->
+
+<div class="declaration-title">
+
+DECLARATION
+
+</div>
+
+<p class="declaration">
+
+I hereby declare that the information furnished in this application is true and correct to the best of my knowledge.
+
+</p>
+
+<p class="declaration">
+
+I understand that if any information is found to be false, my admission may be cancelled.
+
+</p>
+
+
+<!-- ================= SIGNATURE ================= -->
+
+<table class="signature-table">
+
+<tr>
+
+<td>
+
+____________________________
+
+<br>
+
+Parent / Guardian Signature
+
+</td>
+
+<td>
+
+____________________________
+
+<br>
+
+Student Signature
+
+</td>
+
+<td>
+
+____________________________
+
+<br>
+
+Admission Officer Signature
+
+</td>
+
+</tr>
+
+</table>
+
+
+<!-- ================= FOOTER ================= -->
+
+<table class="footer-table">
+
+<tr>
+
+<td>
+
+<b>Date :</b>
+
+<span id="printDate"></span>
+
+</td>
+
+<td class="text-end">
+
+<b>Place :</b>
+
+Yemmiganur
+
+</td>
+
+</tr>
+
+</table>
+
+<div class="generated">
+
+* Generated by SJCET Admission Management System *
+
+</div>
+
+</div>
+
+<script src="../js/print.js"></script>
+
+</body>
+
+</html>

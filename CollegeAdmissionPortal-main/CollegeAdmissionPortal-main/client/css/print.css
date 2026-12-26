@@ -1,0 +1,308 @@
+/* =======================================
+   SJCET PRINT APPLICATION
+=======================================*/
+
+@page{
+    size:A4 portrait;
+    margin:8mm;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:Arial,Helvetica,sans-serif;
+    background:#f2f2f2;
+    font-size:11px;
+    line-height:1.25;
+
+}
+
+.a4{
+
+    width:210mm;
+    min-height:297mm;
+
+    background:#fff;
+
+    margin:auto;
+
+    padding:8mm;
+
+    box-shadow:0 0 10px rgba(0,0,0,.25);
+
+}
+
+/* =======================================
+HEADER
+=======================================*/
+
+.header-table{
+
+    width:100%;
+    border-collapse:collapse;
+    margin-bottom:8px;
+
+}
+
+.logo-cell{
+
+    width:18%;
+    text-align:center;
+    vertical-align:top;
+
+}
+
+.college-cell{
+
+    width:62%;
+    text-align:center;
+
+}
+
+.photo-cell{
+
+    width:20%;
+    text-align:right;
+    vertical-align:top;
+
+}
+
+.college-logo{
+
+    width:75px;
+    height:75px;
+
+}
+
+.student-photo{
+
+    width:110px;
+    height:135px;
+
+    border:1px solid #000;
+
+    object-fit:cover;
+
+}
+
+.college-cell h1{
+
+    font-size:20px;
+    font-weight:bold;
+    margin-bottom:2px;
+
+}
+
+.college-cell h3{
+
+    color:red;
+    font-size:14px;
+    margin-bottom:2px;
+
+}
+
+.college-cell p{
+
+    font-size:10px;
+    margin-bottom:2px;
+
+}
+
+.title-box{
+
+    background:#0d6efd;
+
+    color:white;
+
+    padding:5px;
+
+    font-size:15px;
+
+    font-weight:bold;
+
+    margin-top:6px;
+
+}
+
+/* =======================================
+TABLES
+=======================================*/
+
+.info-table,
+.details-table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    margin-bottom:8px;
+
+}
+
+.info-table th,
+.info-table td,
+.details-table th,
+.details-table td{
+
+    border:1px solid #000;
+
+    padding:4px 6px;
+
+}
+
+.info-table th{
+
+    background:#e6eefb;
+
+}
+
+.details-table th{
+
+    width:22%;
+
+    background:#f5f5f5;
+
+    text-align:left;
+
+}
+
+.details-table td{
+
+    width:28%;
+
+}
+
+/* =======================================
+SECTION
+=======================================*/
+
+.section{
+
+    background:#dbe9ff;
+
+    border:1px solid #7da8ff;
+
+    font-weight:bold;
+
+    padding:5px;
+
+    margin:6px 0;
+
+    font-size:12px;
+
+}
+
+/* =======================================
+DECLARATION
+=======================================*/
+
+.declaration-title{
+
+    background:#dbe9ff;
+
+    border:1px solid #7da8ff;
+
+    padding:5px;
+
+    margin-top:6px;
+
+    font-weight:bold;
+
+}
+
+.declaration{
+
+    text-align:justify;
+
+    margin-top:5px;
+
+    font-size:10.5px;
+
+}
+
+/* =======================================
+SIGNATURE
+=======================================*/
+
+.signature-table{
+
+    width:100%;
+
+    margin-top:18px;
+
+}
+
+.signature-table td{
+
+    text-align:center;
+
+    width:33%;
+
+    font-size:11px;
+
+}
+
+/* =======================================
+FOOTER
+=======================================*/
+
+.footer-table{
+
+    width:100%;
+
+    margin-top:20px;
+
+}
+
+.generated{
+
+    margin-top:10px;
+
+    text-align:center;
+
+    font-size:10px;
+
+    font-style:italic;
+
+    color:#555;
+
+}
+
+/* =======================================
+PRINT
+=======================================*/
+
+@media print{
+
+body{
+
+background:white;
+
+}
+
+.a4{
+
+box-shadow:none;
+
+margin:0;
+
+padding:6mm;
+
+width:100%;
+
+min-height:auto;
+
+}
+
+button{
+
+display:none;
+
+}
+
+}
